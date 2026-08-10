@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>InterviewAce AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <h1>🎤 InterviewAce AI</h1>
+
+        <p>Your Personal AI Interview Coach</p>
+
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <form id="interviewForm" enctype="multipart/form-data">
+
+            <!-- ================= LEFT PANEL ================= -->
+
+            <div class="left-panel">
+
+    <h2>Candidate Details</h2>
+
+    <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Enter Your Name"
+        required>
+
+    <input
+        type="email"
+        name="email"
+        placeholder="Enter Your Email"
+        required>
+
+    <input
+        type="text"
+        name="role"
+        placeholder="Job Role"
+        required>
+
+    <textarea
+        name="jobDescription"
+        placeholder="Paste Job Description"
+        required></textarea>
+
+    <input
+        type="file"
+        name="resume"
+        required>
+
+    <!-- ==========================
+         Interview Difficulty
+    =========================== -->
+
+    <div class="difficulty-box">
+
+    <h3>🎯 Interview Difficulty</h3>
+
+    <label class="difficulty-card">
+
+        <input
+            type="radio"
+            name="difficulty"
+            value="Easy"
+            checked>
+
+        <div class="card-content">
+
+            <h4>🟢 Easy</h4>
+
+            <p>Basic HR Questions</p>
+
+        </div>
+
+    </label>
+
+    <label class="difficulty-card">
+
+        <input
+            type="radio"
+            name="difficulty"
+            value="Moderate">
+
+        <div class="card-content">
+
+            <h4>🟡 Moderate</h4>
+
+            <p>Intermediate Questions</p>
+
+        </div>
+
+    </label>
+
+    <label class="difficulty-card">
+
+        <input
+            type="radio"
+            name="difficulty"
+            value="Hard">
+
+        <div class="card-content">
+
+            <h4>🔴 Hard</h4>
+
+            <p>Advanced AI Interview</p>
+
+        </div>
+
+    </label>
+
+</div>
+
+    <button
+        type="submit"
+        id="startBtn">
+
+        🚀 Start Interview
+
+    </button>
+
+</div>
+
+            <!-- ================= CENTER PANEL ================= -->
+
+            <div class="center-panel">
+
+    <h2>🤖 AI Interviewer</h2>
+
+    <!-- AI Avatar -->
+    <div class="ai-avatar">
+
+        <img
+            id="aiAvatar"
+            src="https://cdn-icons-png.flaticon.com/512/4712/4712027.png"
+            alt="AI Avatar">
+
+    </div>
+
+    <h3 class="ai-name">
+        InterviewAce AI
+    </h3>
+
+    <!-- Interview Status -->
+    <div class="interview-status">
+
+        <div class="status-header">
+
+            <span id="roundTitle">
+                🔵 Round 
+            </span>
+
+            <span id="questionCounter">
+                Question 1 / 5
+            </span>
+
+        </div>
+
+        <p id="roundName">
+            HR Interview
+        </p>
+
+        <div class="progress-container">
+
+            <div
+                id="progressBar"
+                class="progress-bar">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- AI Question Card -->
+     <div id="resumeAnalysis" class="resume-analysis"></div>
+
+    <div class="ai-card">
+
+        <h3>
+            💬 AI Interview Question
+        </h3>
+
+        <div id="aiText">
+
+            👋 Welcome! Click <b>Start Interview</b> to begin.
+
+        </div>
+
+    </div>
+
+    <!-- Candidate Answer -->
+
+    <div class="answer-section">
+
+        <textarea
+        id="candidateAnswer"
+           placeholder="🎤 Speak or type your answer here..."></textarea>
+        <button
+            type="button"
+            id="submitAnswerBtn">
+
+            ✅ Submit Answer
+
+        </button>
+
+    </div>
+
+    <!-- Mic -->
+
+    <button
+        type="button"
+        id="micBtn">
+
+        🎤 Start Speaking
+
+    </button>
+
+</div>
+            <!-- ================= RIGHT PANEL ================= -->
+
+            <div class="right-panel">
+
+                <h2>📷 Live Camera</h2>
+
+                <video
+                    id="webcam"
+                    autoplay
+                    playsinline>
+
+                </video>
+
+            </div>
+
+        </form>
+
+    </main>
+
+<!-- ================= CHAT ================= -->
+
+<div id="chatContainer">
+
+    <h2>💬 Interview Conversation</h2>
+
+    <div id="chatBox">
+
+        <div class="ai-message">
+            🤖 <b>InterviewAce AI:</b><br>
+            Welcome! Click <b>Start Interview</b> to begin.
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= IDEAL ANSWERS ================= -->
+
+<div id="idealAnswers" class="ideal-answers">
+
+</div>
+<div id="interviewReport" class="interview-report">
+
+</div>
+<div class="download-buttons">
+
+    <button id="downloadReportBtn">
+
+        📄 Download Interview Report
+
+    </button>
+
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1280 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.container{
+    width:95%;
+    max-width:1600px;
+    margin:20px auto;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+header h1{
+    font-size:45px;
+    color:#38bdf8;
+}
+
+header p{
+    color:#cbd5e1;
+    margin-top:10px;
+}
+
+/* ==========================
+   MAIN LAYOUT
+========================== */
+
+form{
+    display:grid;
+    grid-template-columns:330px 1fr 360px;
+    gap:25px;
+    align-items:start;
+}
+
+/* ==========================
+   PANELS
+========================== */
+
+.left-panel,
+.center-panel,
+.right-panel{
+
+    background:#1e293b;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+}
+
+/* ==========================
+   LEFT PANEL
+========================== */
+
+.left-panel h2{
+    margin-bottom:20px;
+}
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+}
+
+textarea{
+
+    height:140px;
+
+    resize:none;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ==========================
+   CENTER PANEL
+========================== */
+
+.center-panel{
+
+    min-height:760px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    overflow-y:auto;
+
+}
+
+.center-panel h2{
+
+    margin-bottom:15px;
+
+}
+
+/* ==========================
+   AI AVATAR
+========================== */
+
+.ai-avatar{
+
+    width:220px;
+
+    height:220px;
+
+    border-radius:50%;
+
+    background:#0f172a;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    flex-shrink:0;
+
+    border:3px solid #38bdf8;
+
+}
+
+.ai-avatar img{
+
+    width:160px;
+
+    height:160px;
+
+    object-fit:contain;
+
+}
+
+.ai-speaking{
+
+    animation:speak 0.8s infinite;
+
+}
+
+@keyframes speak{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ==========================
+   AI NAME
+========================== */
+
+#aiName{
+
+    margin-top:15px;
+
+    color:#38bdf8;
+
+}
+
+/* ==========================
+   AI QUESTION
+========================== */
+
+#aiText{
+
+    margin-top:20px;
+
+    width:100%;
+
+    min-height:80px;
+
+    max-height:120px;
+
+    overflow-y:auto;
+
+    text-align:left;
+
+    line-height:1.6;
+
+}
+
+/* ==========================
+   RESUME ANALYSIS
+========================== */
+
+.resume-analysis{
+
+    width:100%;
+
+    height:220px;
+    flex-shrink:0;
+
+    margin-top:20px;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    background:#101827;
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    overflow-y:auto;
+
+    overflow-x:hidden;
+
+    white-space:pre-wrap;
+
+    line-height:1.7;
+    
+
+}
+.resume-analysis::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+.resume-analysis::-webkit-scrollbar-thumb{
+
+    background:#3b82f6;
+
+    border-radius:10px;
+
+}
+
+.resume-analysis h3{
+
+    color:#38bdf8;
+
+    margin-bottom:10px;
+
+}
+
+.resume-analysis pre{
+
+    white-space:pre-wrap;
+
+    color:#ddd;
+
+    line-height:1.6;
+
+}
+
+/* ==========================
+   MIC BUTTON
+========================== */
+
+.mic-section{
+
+    width:100%;
+
+    margin-top:auto;
+
+}
+
+/* ==========================
+   RIGHT PANEL
+========================== */
+
+.right-panel h2{
+
+    margin-bottom:20px;
+
+}
+
+#webcam{
+
+    width:100%;
+
+    height:520px;
+
+    background:black;
+
+    border-radius:15px;
+
+    object-fit:cover;
+
+    border:3px solid #38bdf8;
+
+}
+
+/* ==========================
+   CHAT BOX
+========================== */
+
+#chatBox{
+
+    margin-top:25px;
+
+    background:#1e293b;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    height:220px;
+
+    overflow-y:auto;
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:1200px){
+
+    form{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .right-panel,
+    .left-panel,
+    .center-panel{
+
+        width:100%;
+
+    }
+
+}
+/* ==========================
+   CHAT CONTAINER
+========================== */
+
+#chatContainer{
+
+    margin-top:25px;
+
+    background:#1e293b;
+
+    border-radius:18px;
+
+    padding:20px;
+
+}
+
+#chatContainer h2{
+
+    color:#38bdf8;
+
+    margin-bottom:20px;
+
+}
+
+#chatBox{
+
+    height:350px;
+
+    overflow-y:auto;
+
+    background:#0f172a;
+
+    border-radius:15px;
+
+    padding:15px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+/* AI Message */
+
+.ai-message{
+
+    width:75%;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:12px 16px;
+
+    border-radius:15px 15px 15px 0;
+
+    align-self:flex-start;
+
+    line-height:1.6;
+
+}
+
+/* User Message */
+
+.user-message{
+
+    width:75%;
+
+    background:#16a34a;
+
+    color:white;
+
+    padding:12px 16px;
+
+    border-radius:15px 15px 0 15px;
+
+    align-self:flex-end;
+
+    line-height:1.6;
+
+}
+/* =======================================
+   📘 IDEAL ANSWERS
+======================================= */
+
+.ideal-answers{
+
+    margin-top:30px;
+
+    background:#1e293b;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.3);
+
+}
+
+.ideal-answers h2{
+
+    color:#38bdf8;
+
+    margin-bottom:25px;
+
+    text-align:center;
+
+}
+
+.answer-card{
+
+    background:#0f172a;
+
+    border-left:5px solid #38bdf8;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+}
+
+.answer-card h3{
+
+    color:#38bdf8;
+
+    margin-bottom:12px;
+
+}
+
+.answer-card strong{
+
+    color:white;
+
+    display:block;
+
+    margin-bottom:15px;
+
+}
+
+.answer-card p{
+
+    color:#d1d5db;
+
+    line-height:1.8;
+
+    white-space:pre-wrap;
+
+}
+/* ==========================
+   Interview Difficulty
+========================== */
+
+.difficulty-box{
+    margin:20px 0;
+}
+
+.difficulty-box h3{
+    margin-bottom:15px;
+    color:#ffffff;
+    font-size:20px;
+}
+
+.difficulty-option{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:12px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.difficulty-option input[type="radio"]{
+    width:18px;
+    height:18px;
+    cursor:pointer;
+}
+/* ==========================
+   INTERVIEW DIFFICULTY CARDS
+========================== */
+
+.difficulty-box{
+    margin:25px 0;
+}
+
+.difficulty-box h3{
+    margin-bottom:15px;
+    color:#ffffff;
+    font-size:20px;
+}
+
+.difficulty-card{
+
+    display:block;
+
+    margin-bottom:15px;
+
+    cursor:pointer;
+
+}
+
+.difficulty-card input{
+
+    display:none;
+
+}
+
+.card-content{
+
+    background:rgba(255,255,255,0.06);
+
+    border:2px solid transparent;
+
+    border-radius:12px;
+
+    padding:15px;
+
+    transition:.3s;
+
+}
+
+.card-content h4{
+
+    color:white;
+
+    margin-bottom:6px;
+
+}
+
+.card-content p{
+
+    color:#cbd5e1;
+
+    font-size:14px;
+
+}
+
+/* Hover Effect */
+
+.difficulty-card:hover .card-content{
+
+    border-color:#38bdf8;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(56,189,248,.2);
+
+}
+
+/* Selected Card */
+
+.difficulty-card input:checked + .card-content{
+
+    border-color:#2563eb;
+
+    background:rgba(37,99,235,.20);
+
+    box-shadow:0 0 20px rgba(37,99,235,.35);
+
+}
+/* ==========================
+   INTERVIEW STATUS
+========================== */
+
+.interview-status{
+
+    margin-top:20px;
+    margin-bottom:25px;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.12);
+
+}
+
+#roundTitle{
+
+    color:#38bdf8;
+
+    font-size:24px;
+
+    margin-bottom:8px;
+
+}
+
+#roundName{
+
+    color:white;
+
+    font-size:18px;
+
+    margin-bottom:8px;
+
+}
+
+#questionCounter{
+
+    color:#cbd5e1;
+
+    margin-bottom:15px;
+
+}
+
+/* Progress Bar */
+
+.progress-container{
+
+    width:100%;
+
+    height:10px;
+
+    background:rgba(255,255,255,.15);
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+}
+
+.progress-bar{
+
+    width:10%;
+
+    height:100%;
+
+    background:linear-gradient(90deg,#2563eb,#38bdf8);
+
+    border-radius:50px;
+
+    transition:.5s;
+
+}
+/* ===========================
+   CENTER PANEL (NEW DESIGN)
+=========================== */
+
+.center-panel{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+}
+
+.ai-name{
+
+    margin-top:10px;
+    color:#35b8ff;
+    font-size:28px;
+    font-weight:700;
+
+}
+
+.interview-status{
+
+    width:90%;
+    background:#2a3447;
+    margin-top:20px;
+    padding:18px;
+    border-radius:18px;
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.status-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+#roundTitle{
+
+    font-size:22px;
+    font-weight:bold;
+    color:#4fb8ff;
+
+}
+
+#questionCounter{
+
+    color:#d7d7d7;
+    font-size:15px;
+
+}
+
+#roundName{
+
+    margin-top:12px;
+    color:white;
+    font-size:18px;
+
+}
+
+.progress-container{
+
+    width:100%;
+    height:10px;
+    background:#1b2233;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:12px;
+
+}
+
+.center-progress-bar{
+
+    width:10%;
+    height:100%;
+    background:#2f80ed;
+    border-radius:20px;
+
+}
+
+.ai-card{
+
+    width:90%;
+    margin-top:25px;
+    background:#151d2d;
+    border-radius:18px;
+    padding:22px;
+    min-height:180px;
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.ai-card h3{
+
+    color:#35b8ff;
+    margin-bottom:18px;
+
+}
+
+#aiText{
+
+    color:white;
+    line-height:1.8;
+    font-size:18px;
+
+}
+
+.answer-section{
+
+    width:90%;
+    margin-top:22px;
+
+}
+
+#candidateAnswer{
+
+    width:100%;
+
+    min-height:180px;
+
+    background:#131c2d;
+
+    color:#ffffff;
+
+    border:2px solid #2f80ed;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    font-size:16px;
+
+    line-height:1.7;
+
+    resize:none;
+
+    outline:none;
+
+    transition:.3s;
+
+    box-sizing:border-box;
+
+}
+
+#candidateAnswer::placeholder{
+
+    color:#9fb3d9;
+
+}
+
+#candidateAnswer:focus{
+
+    border-color:#35b8ff;
+
+    box-shadow:0 0 18px rgba(53,184,255,.35);
+
+}
+
+#submitAnswerBtn{
+
+    width:100%;
+
+    margin-top:18px;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .3s ease;
+
+    box-shadow:0 10px 25px rgba(37,99,235,.35);
+
+}
+
+#submitAnswerBtn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 15px 35px rgba(37,99,235,.45);
+
+}
+
+#submitAnswerBtn:active{
+
+    transform:scale(.98);
+
+}
+
+#submitAnswerBtn:hover{
+
+    background:#1768d1;
+
+}
+
+#micBtn{
+
+    width:90%;
+    margin-top:18px;
+    padding:16px;
+    border:none;
+    border-radius:15px;
+    background:#18a558;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+#micBtn:hover{
+
+    background:#148648;
+
+}
+/* ==============================
+   AI Interview Report
+============================== */
+
+.interview-report{
+
+    width:90%;
+
+    margin:30px auto;
+
+}
+
+.report-card{
+
+    background:#101827;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.1);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+.report-card pre{
+
+    white-space:pre-wrap;
+
+    font-family:inherit;
+
+    line-height:1.8;
+
+    margin:0;
+
+}
+
+.interview-report h2{
+
+    color:#3b82f6;
+
+    margin-bottom:15px;
+
+    text-align:center;
+
+}
+/* ==========================
+   AI Interview Report
+========================== */
+
+.interview-report{
+
+    width:100%;
+
+    margin-top:30px;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    background:#101827;
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.interview-report h2{
+
+    color:#3b82f6;
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+.report-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+    margin-bottom:25px;
+
+}
+
+.report-card{
+
+    background:#1b2435;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+}
+
+.report-card h3{
+
+    color:#9ca3af;
+
+    margin-bottom:10px;
+
+}
+
+.report-card h1{
+
+    font-size:36px;
+
+    color:#3b82f6;
+
+}
+
+.improvement-box{
+
+    background:#1b2435;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    line-height:1.8;
+
+}
+
+.improvement-box h3{
+
+    margin-bottom:15px;
+
+    color:#facc15;
+
+}
+/* ==============================
+   AI Interview Report
+============================== */
+
+.interview-report{
+
+    width:100%;
+
+    margin-top:40px;
+
+}
+
+.interview-report h2{
+
+    text-align:center;
+
+    color:#4f8cff;
+
+    margin-bottom:25px;
+
+    font-size:32px;
+
+}
+
+.report-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+.report-card{
+
+    background:linear-gradient(145deg,#1d2940,#24324a);
+
+    border:1px solid rgba(79,140,255,.35);
+
+    border-radius:18px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+}
+
+.report-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 20px rgba(79,140,255,.35);
+
+}
+
+.report-card h3{
+
+    color:#9ca3af;
+
+    font-size:18px;
+
+    margin-bottom:15px;
+
+}
+
+.report-card h1{
+
+    color:#ffffff;
+
+    font-size:38px;
+
+    font-weight:700;
+
+}
+
+.improvement-box{
+
+    background:#1d2940;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-left:5px solid #f59e0b;
+
+    border-radius:18px;
+
+    padding:25px;
+
+}
+
+.improvement-box h3{
+
+    color:#fbbf24;
+
+    margin-bottom:20px;
+
+}
+
+.improvement-box pre{
+
+    white-space:pre-wrap;
+
+    color:#e5e7eb;
+
+    line-height:1.8;
+
+    font-size:16px;
+
+    font-family:inherit;
+
+}
+@media(max-width:900px){
+
+.report-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+/* ==============================
+   Download Report Button
+============================== */
+
+.download-buttons{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    margin:30px 0;
+
+}
+
+#downloadReportBtn{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(37,99,235,.25);
+
+}
+
+#downloadReportBtn:hover{
+
+    transform:translateY(-3px);
+
+    background:#1d4ed8;
+
+}
